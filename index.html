@@ -4,16 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>citalopram</title>
-    <meta name="description" content="citalopram — builds tools, trades markets, ships things that compound." />
+    <meta name="description" content="I build tools and trade markets. The serotonin is prescribed. The tren isn’t." />
     <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://www.ctlx.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.ctlx.app/" />
+    <meta property="og:title" content="citalopram" />
+    <meta property="og:description" content="I build tools and trade markets. The serotonin is prescribed. The tren isn’t." />
+    <meta property="og:image" content="https://www.ctlx.app/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="citalopram — I build tools and trade markets." />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="assets/ctlx.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- gradients for the Zarobenqo mark -->
+    <!-- gradients for the Zarobenqo mark, Claude mark -->
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
       <defs>
         <linearGradient id="glyph-ink" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="80" y2="80">
@@ -27,211 +37,233 @@
           <stop offset="1" stop-color="#ffffff" stop-opacity=".05" />
         </linearGradient>
         <symbol id="claude" viewBox="0 0 24 24"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z" /></symbol>
-        <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></symbol>
-        <symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" /></symbol>
-        <!-- Yapin.gg bear, traced from their logo; eyes and mouth wind the other way so they cut out -->
-        <symbol id="i-yapin" viewBox="0 40 512 432"><path d="M160 120C210 100 302 100 352 120C430 150 500 220 500 290C500 380 400 430 256 430C112 430 12 380 12 290C12 220 82 150 160 120ZM42 135A58 58 0 1 1 158 135A58 58 0 1 1 42 135ZM354 135A58 58 0 1 1 470 135A58 58 0 1 1 354 135ZM120 275A33 48 0 1 0 186 275A33 48 0 1 0 120 275ZM328 275A30 47 0 1 0 388 275A30 47 0 1 0 328 275ZM205 318C205 345 222 375 252 375C282 375 300 345 300 302Z" /></symbol>
       </defs>
     </svg>
 
-    <header class="nav">
-      <div class="wrap">
-        <a class="brand" href="#top" aria-label="CTLX">
-          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
-            <path class="upper" pathLength="1" d="M27 25 L50 46 L73 25" />
-            <path class="caret" pathLength="1" d="M27 75 L50 54 L73 75" />
-          </svg>
-        </a>
-        <nav aria-label="Sections">
-          <a href="#projects">Projects</a>
-          <a href="#vibecoding">Vibecoding</a>
-          <a href="#discontinued">Discontinued</a>
-        </nav>
-      </div>
-    </header>
-
-    <main id="top">
+    <main>
       <section class="hero wrap">
-        <!-- GitHub serves the current avatar; the local copy covers a failed load -->
-        <img class="portrait" style="--i: 0" src="https://github.com/whynoctlx.png?size=320" onerror="this.onerror = null; this.src = 'assets/profile-192.jpeg'" alt="" width="160" height="160" draggable="false" />
-        <div class="intro">
-          <h1 style="--i: 1">citalopram</h1>
-          <p class="lede" style="--i: 2">Builds tools, trades markets, selectively inhibits serotonin reuptake, unselectively runs tren.</p>
-          <p class="built-by" style="--i: 3">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#claude" /></svg>
-            Built by Claude Opus 5.5
-          </p>
+        <h1 style="--i: 0">citalopram</h1>
+        <div class="hero-grid">
+          <div class="hero-me" style="--i: 1">
+            <!-- GitHub serves the current avatar; the local copy covers a failed load -->
+            <img class="portrait" src="https://github.com/whynoctlx.png?size=320" onerror="this.onerror = null; this.src = 'assets/profile-192.jpeg'" alt="" width="160" height="160" draggable="false" />
+            <div>
+          <p class="lede">I build tools and trade markets.<br /> The serotonin is prescribed.<br /> The tren isn’t.</p>
+          <p class="note">Runs on daily citalopram, Claude and spite.</p>
+              <p class="note now">Now: redesigning this page. Again. <time datetime="2026-11">Nov 2026</time></p>
         </div>
-      </section>
-
-      <section class="wrap" id="socials">
-        <h2 class="reveal">Socials</h2>
-        <ul class="socials reveal">
-          <li>
-            <a class="social" href="https://github.com/whynoctlx" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github" /></svg>
-              GitHub <span>whynoctlx</span>
-            </a>
-          </li>
-          <li>
-            <button class="social" type="button" data-copy="cipramil" aria-label="Copy Discord username @cipramil">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord" /></svg>
-              Discord <span aria-live="polite">@cipramil</span>
-            </button>
-          </li>
-          <li>
-            <button class="social" type="button" data-copy="citalopram" aria-label="Copy Yapin.gg username @citalopram">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-yapin" /></svg>
-              Yapin.gg <span aria-live="polite">@citalopram</span>
-            </button>
-          </li>
-        </ul>
+          </div>
+          <ul class="socials" style="--i: 2" aria-label="Elsewhere">
+            <li><a class="social" href="https://github.com/whynoctlx" target="_blank" rel="noopener"><small>GitHub</small> <span>whynoctlx ↗</span></a></li>
+            <li><button class="social" type="button" data-copy="cipramil" aria-label="Copy Discord username @cipramil"><small aria-live="polite">Discord</small> <span>@cipramil</span></button></li>
+            <li><button class="social" type="button" data-copy="citalopram" aria-label="Copy Yapin.gg username @citalopram"><small aria-live="polite">Yapin.gg</small> <span>@citalopram</span></button></li>
+          </ul>
+        </div>
       </section>
 
       <section class="wrap" id="projects">
-        <h2 class="reveal">Projects</h2>
-        <div class="pair">
-          <article class="card reveal">
-            <div class="lockup">
-              <span class="mark" id="mark">
-                <svg class="hair" viewBox="0 0 100 100" aria-hidden="true">
-                  <line pathLength="1" x1="27" y1="73" x2="73" y2="27" />
-                </svg>
-                <svg class="glyph" viewBox="0 0 100 100" aria-hidden="true">
-                  <path class="z" pathLength="1" d="M22 24 H45 L24 45 H42" />
-                  <circle class="q-ring" pathLength="1" cx="64" cy="64" r="12" transform="rotate(45 64 64)" />
-                  <path class="q-tail" pathLength="1" d="M70 70 L80 80" />
-                </svg>
-              </span>
-              <h3>Zarobenqo</h3>
+        <h2 class="intro reveal">Things I’m building.</h2>
+        <ol class="cards">
+          <li class="card reveal">
+            <div class="preview pv-zaro" aria-hidden="true">
+              <div class="pv-phone">
+                <p class="pv-label">Today</p>
+                <p class="pv-big">€84.20</p>
+                <p class="pv-small">after the cut · 23 stops</p>
+                <div class="pv-bars"><i style="--h: 0.45"></i><i style="--h: 0.6"></i><i style="--h: 0.3"></i><i style="--h: 0.75"></i><i style="--h: 0.5"></i><i style="--h: 0.9"></i><i style="--h: 0.4"></i><i style="--h: 0.65"></i><i style="--h: 0.55"></i><i style="--h: 0.8"></i><i style="--h: 0.35"></i><i style="--h: 0.7"></i><i style="--h: 0.6"></i><i style="--h: 1"></i></div>
+                <div class="pv-row"><span>This month</span><b>€1,212</b></div>
+                <div class="pv-row"><span>Forecast</span><b>€1,940</b></div>
+              </div>
             </div>
-            <p>
-              The original courier app, rebuilt. Same APIs underneath, a new interface throughout,
-              and earnings added.
-            </p>
-            <ul class="tags" aria-label="Built with"><li>Next.js 16</li><li>Turso</li><li>Drizzle</li></ul>
-            <span class="button disabled foot">
-              <svg viewBox="0 0 16 16" aria-hidden="true">
-                <path d="M4 7.5h8v6H4zM5.75 7.5V5.25a2.25 2.25 0 0 1 4.5 0V7.5" />
-              </svg>
-              Private
-            </span>
-          </article>
-
-          <a class="card dark reveal" href="https://compound.ctlx.app" target="_blank" rel="noopener">
-            <h3>Compound</h3>
-            <p>
-              Steroid cycle plotter. Models active compound levels from half-lives published in
-              clinical studies and drug labels.
-            </p>
-            <ul class="tags" aria-label="Built with"><li>Next.js 16</li><li>Lightweight Charts</li></ul>
-            <svg class="curve" aria-hidden="true">
-              <path id="curve" pathLength="1" />
-            </svg>
-            <span class="button on-dark foot">Open <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" /></svg></span>
-          </a>
-        </div>
-
-        <dl class="rows">
-          <div class="reveal">
-            <dt><a href="https://ctlx.app" target="_blank" rel="noopener">ctlx.app</a></dt>
-            <dd>Only this intro card, for now.</dd>
-          </div>
-          <div class="reveal">
-            <dt><a href="https://whyno.love" target="_blank" rel="noopener">whyno.love</a></dt>
-            <dd>Second node.</dd>
-          </div>
-        </dl>
+            <div class="card-body">
+              <p class="status">Private</p>
+              <div class="title">
+                <span class="mark" id="mark">
+                  <svg class="hair" viewBox="0 0 100 100" aria-hidden="true">
+                    <line pathLength="1" x1="27" y1="73" x2="73" y2="27" />
+                  </svg>
+                  <svg class="glyph" viewBox="0 0 100 100" aria-hidden="true">
+                    <path class="z" pathLength="1" d="M22 24 H45 L24 45 H42" />
+                    <circle class="q-ring" pathLength="1" cx="64" cy="64" r="12" transform="rotate(45 64 64)" />
+                    <path class="q-tail" pathLength="1" d="M70 70 L80 80" />
+                  </svg>
+                </span>
+                <h3>Zarobenqo</h3>
+                <p class="sub">Earnings tracker for couriers</p>
+              </div>
+              <p class="desc">Shows what today and the month actually paid after the courier's cut, predicts the month, and logs a day's deliveries from one photo. Built for me and a few colleagues on top of the courier company's own API.</p>
+              <div class="card-foot">
+                <ul class="tags" aria-label="Built with"><li>Next.js 16</li><li>Turso</li><li>Drizzle</li></ul>
+              </div>
+            </div>
+          </li>
+          <li class="card reveal">
+            <div class="preview pv-lowkey" aria-hidden="true">
+              <div class="pv-window">
+                <div class="pv-side">
+                  <p class="pv-app"><i></i><i></i><i></i><b>lowkey</b><span>demo</span></p>
+                  <p class="pv-search">Search</p>
+                  <p class="pv-nav is-on">Home</p>
+                  <p class="pv-nav">Liked songs</p>
+                  <p class="pv-nav">Recently played</p>
+                  <p class="pv-sec">Pinned</p>
+                  <p class="pv-pl"><i></i><b>Late Night Drive</b><span>6 songs</span></p>
+                  <p class="pv-pl is-artist"><i></i><b>Separ</b></p>
+                  <p class="pv-pl is-artist"><i></i><b>Pil C</b></p>
+                  <p class="pv-pl"><i></i><b>Gym</b><span>7 songs</span></p>
+                </div>
+                <div class="pv-main">
+                  <p class="pv-crumb">Home</p>
+                  <p class="pv-h">Home<span>Saturday, November 21</span></p>
+                  <div class="pv-grid"><figure><i></i><b>Daily Mix 1</b><span>Mixed for you</span></figure><figure><i></i><b>Discover Weekly</b><span>Fresh picks</span></figure><figure><i></i><b>Late Night Drive</b><span>You</span></figure><figure><i></i><b>Drum &amp; Bass Mix</b><span>Mixed for you</span></figure><figure><i></i><b>Release Radar</b><span>New this week</span></figure></div>
+                  <p class="pv-h2">Made for You</p>
+                  <div class="pv-grid"><figure><i></i><b>Daily Mix 5</b><span>Mixed for you</span></figure><figure><i></i><b>Daily Mix 2</b><span>Mixed for you</span></figure><figure><i></i><b>Daily Mix 3</b><span>Mixed for you</span></figure><figure><i></i><b>Daily Mix 4</b><span>Mixed for you</span></figure><figure><i></i><b>Gym</b><span>You</span></figure></div>
+                  <p class="pv-h2">Recently played</p>
+                  <div class="pv-grid"><figure><i></i><b>Brassislava</b><span>Luca Brassi10x</span></figure><figure><i></i><b>Late Night Drive</b><span>You</span></figure><figure><i></i><b>Monarchia</b><span>Separ</span></figure><figure><i></i><b>Sampler 4</b><span>187 Strassenbande</span></figure><figure><i></i><b>Torus</b><span>Sub Focus</span></figure></div>
+                </div>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="status is-public">Public</p>
+              <div class="title">
+                <img class="logo" src="assets/lowkey.svg" alt="" width="40" height="40" draggable="false" />
+                <h3>Lowkey</h3>
+                <p class="sub">Spotify, quieter</p>
+              </div>
+              <p class="desc">A native desktop player for Spotify. Same account, library and playback, in a calmer window: no promos, nothing cut off with "…", pages preloaded on hover, and nothing running while paused.</p>
+              <div class="card-foot">
+                <a class="visit" href="https://lowkey.ctlx.app" target="_blank" rel="noopener">Open lowkey.ctlx.app ↗</a>
+              </div>
+            </div>
+          </li>
+        </ol>
+        <ol class="cards repos">
+          <li class="card reveal">
+            <div class="card-body">
+              <p class="status is-public">Open source</p>
+              <div class="title">
+                <img class="logo" src="assets/lowkey.svg" alt="" width="40" height="40" draggable="false" />
+                <h3>lowkey-website</h3>
+                <p class="sub">Lowkey’s site and demo</p>
+              </div>
+              <p class="desc">The landing page at lowkey.ctlx.app, plus the demo that lets you click around Lowkey without installing it.</p>
+              <div class="card-foot">
+                <ul class="tags" aria-label="Built with"><li>SvelteKit</li><li>TypeScript</li></ul>
+                <a class="visit" href="https://github.com/whynoctlx/lowkey-website" target="_blank" rel="noopener">Source ↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="card reveal">
+            <div class="card-body">
+              <p class="status is-public">Open source</p>
+              <div class="title">
+                <img class="logo" src="assets/ctlx.svg" alt="" width="40" height="40" draggable="false" />
+                <h3>ctlx-website</h3>
+                <p class="sub">This page, yes</p>
+              </div>
+              <p class="desc">One HTML file, one stylesheet, one script. No framework, no build step, and still five redesigns of the intro card.</p>
+              <div class="card-foot">
+                <ul class="tags" aria-label="Built with"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <a class="visit" href="https://github.com/whynoctlx/ctlx-website" target="_blank" rel="noopener">Source ↗</a>
+              </div>
+            </div>
+          </li>
+        </ol>
       </section>
 
-      <section class="wrap split" id="vibecoding">
-        <div class="reveal">
-          <h2>Vibecoding</h2>
-          <p>Three models, in the order I reach for them.</p>
-        </div>
-        <div class="terminal reveal" role="img" aria-label="Model ranking: 1 Claude Opus 5.5, favourite. 2 Claude Sonnet 5.5, secondary. 3 Claude Haiku 5.5, workhorse.">
-          <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
-          <pre aria-hidden="true"><span style="--l: 0">$ models --rank</span>
-<span style="--l: 1">1  Claude Opus 5.5     <em># favourite</em></span>
-<span style="--l: 2">2  Claude Sonnet 5.5   <em># secondary</em></span>
-<span style="--l: 3">3  Claude Haiku 5.5    <em># workhorse</em></span></pre>
-        </div>
-        <div class="usage reveal">
-          <div class="usage-head">
-            <h3>Usage</h3>
-            <p>Any given Tuesday.</p>
+      <section class="wrap" id="vibecoding">
+        <div class="vibe reveal">
+          <div class="ranking">
+            <h2 class="intro">Three models, in the order I reach for them.</h2>
+            <ol class="models">
+              <li style="--l: 0"><span class="rank">1</span><b>Opus 5.5</b><span class="role">favourite</span></li>
+              <li style="--l: 1"><span class="rank">2</span><b>Sonnet 5.5</b><span class="role">secondary</span></li>
+              <li style="--l: 2"><span class="rank">3</span><b>Haiku 5.5</b><span class="role">workhorse</span></li>
+            </ol>
           </div>
-          <dl>
-            <div style="--p: 1.0; --l: 0">
-              <dt>Current session</dt>
-              <dd class="pct">100% used</dd>
-              <dd class="bar" aria-hidden="true"><i></i></dd>
-              <dd class="when">Resets in 4 h 59 min</dd>
+          <div class="usage">
+            <div class="usage-head">
+              <h3><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#claude" /></svg>Usage</h3>
+              <p>Any given Tuesday.</p>
             </div>
-            <div style="--p: 0.97; --l: 1">
-              <dt>Weekly, all models</dt>
-              <dd class="pct">97% used</dd>
-              <dd class="bar" aria-hidden="true"><i></i></dd>
-              <dd class="when">Resets Monday</dd>
-            </div>
-            <div style="--l: 2">
-              <dt>Breakdown</dt>
-              <dd class="pct">by model</dd>
-              <dd class="bar split-bar" aria-hidden="true"><i style="--p: 1"></i></dd>
-              <dd class="when">
-                <ul class="legend">
-                  <li>Opus 5.5 <b>100%</b></li>
-                </ul>
-              </dd>
-            </div>
-            <div>
-              <dt>Session cost</dt>
-              <dd class="pct">$16.34</dd>
-              <dd class="when">Five redesigns of one intro card.</dd>
-              <dd class="stats">
-                <ul>
-                  <li><span>Lines</span><b>+1,508</b></li>
-                  <li><span>Input</span><b>412</b></li>
-                  <li><span>Output</span><b>59.6k</b></li>
-                  <li><span>Cache read</span><b>36.9M</b></li>
-                  <li><span>Cache write</span><b>498.3k</b></li>
-                </ul>
-              </dd>
-            </div>
-          </dl>
+            <dl>
+              <div style="--p: 0; --l: 0">
+                <dt>Current session</dt>
+                <dd class="pct">0% left</dd>
+                <dd class="bar" aria-hidden="true"><i></i></dd>
+                <dd class="when">Resets in 4 h 59 min</dd>
+              </div>
+              <div style="--p: 0.03; --l: 1">
+                <dt>Weekly, all models</dt>
+                <dd class="pct">3% left</dd>
+                <dd class="bar" aria-hidden="true"><i></i></dd>
+                <dd class="when">Resets Monday</dd>
+              </div>
+              <div style="--l: 2">
+                <dt>Breakdown</dt>
+                <dd class="pct">by model</dd>
+                <dd class="bar split-bar" aria-hidden="true"><i style="--p: 1"></i></dd>
+                <dd class="when">
+                  <ul class="legend">
+                    <li>Opus 5.5 <b>100%</b></li>
+                  </ul>
+                </dd>
+              </div>
+              <div>
+                <dt>Session cost</dt>
+                <dd class="pct">$38.57</dd>
+                <dd class="when">Five redesigns of one intro card.</dd>
+                <dd class="stats">
+                  <ul>
+                    <li><span>Lines</span><b>+2,836</b></li>
+                    <li><span>Input</span><b>1.1k</b></li>
+                    <li><span>Output</span><b>269.2k</b></li>
+                    <li><span>Cache read</span><b>76.8M</b></li>
+                    <li><span>Cache write</span><b>1.8M</b></li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </section>
 
       <section class="wrap" id="discontinued">
-        <h2 class="reveal">Discontinued</h2>
-        <dl class="rows">
-          <div class="reveal">
-            <dt>Neutron.technology</dt>
-            <dd>A Lua script for Neverlose.cc. The most advanced semirage helper available.</dd>
-            <dd><ul class="tags" aria-label="Built with"><li>Lua</li></ul></dd>
-          </div>
-          <div class="reveal">
-            <dt>CTLX TradeLog</dt>
-            <dd>A simple JSON trade logger. It worked the numbers out of the data, so nobody had to by hand.</dd>
-            <dd><ul class="tags" aria-label="Built with"><li>Next.js 16</li><li>Python</li></ul></dd>
-          </div>
-          <div class="reveal">
-            <dt>CTLX Atlas</dt>
-            <dd>An all-in-one trading platform on a trading API, built for prop firms and multiple accounts.</dd>
-            <dd><ul class="tags" aria-label="Built with"><li>Next.js 16</li><li>Python</li></ul></dd>
-          </div>
-        </dl>
+        <h2 class="intro reveal">Things I stopped building.</h2>
+        <ol class="archive">
+          <li class="reveal">
+            <h3>Neutron.technology</h3>
+            <p>A Lua script for Neverlose.cc. The most advanced semirage helper available.</p>
+            <ul class="tags" aria-label="Built with"><li>Lua</li></ul>
+          </li>
+          <li class="reveal">
+            <h3>CTLX TradeLog</h3>
+            <p>A simple JSON trade logger. It worked the numbers out of the data, so nobody had to by hand.</p>
+            <ul class="tags" aria-label="Built with"><li>Next.js 16</li><li>Python</li></ul>
+          </li>
+          <li class="reveal">
+            <h3>CTLX Atlas</h3>
+            <p>An all-in-one trading platform on a trading API, built for prop firms and multiple accounts.</p>
+            <ul class="tags" aria-label="Built with"><li>Next.js 16</li><li>Python</li></ul>
+          </li>
+        </ol>
       </section>
     </main>
 
     <footer>
       <div class="wrap">
-        <nav aria-label="Footer">
-          <a href="https://compound.ctlx.app" target="_blank" rel="noopener">Compound</a>
-          <a href="https://whyno.love" target="_blank" rel="noopener">whyno.love</a>
-          <a href="https://ctlx.app" target="_blank" rel="noopener">ctlx.app</a>
-        </nav>
-        <span class="credit">© 2026 citalopram · <span class="made"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#claude" /></svg>Claude Opus 5.5</span></span>
+        <p class="intro signoff">That’s the whole page.<br /> Take your meds.</p>
+        <div class="foot-row">
+          <p class="copy">© 2026 citalopram</p>
+          <nav aria-label="Footer">
+            <a href="https://whyno.love" target="_blank" rel="noopener">whyno.love ↗</a>
+            <a href="https://ctlx.app" target="_blank" rel="noopener">ctlx.app ↗</a>
+          </nav>
+          <div class="foot-end">
+            <span class="made"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#claude" /></svg>Built with Claude Opus 5.5</span>
+            <a href="#">Back to top ↑</a>
+          </div>
+        </div>
       </div>
     </footer>
 
